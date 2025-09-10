@@ -1,0 +1,5 @@
+{
+  "name": "Editor de Imágenes Nano Banana",
+  "description": "Una aplicación web para retocar y editar imágenes utilizando el modelo de IA Gemini 'nano-banana'. Sube una imagen, describe los cambios que deseas y deja que la IA haga su magia.",
+  "requestFramePermissions": []
+}
